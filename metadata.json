@@ -1,0 +1,6 @@
+{
+  "name": "Browser History Visualizer",
+  "description": "An interactive, educational system to visualize browser navigation stacks, back/forward behavior, and branching logic with smooth animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
